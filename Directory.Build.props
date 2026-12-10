@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <!-- NuGet's vulnerability audit needs api.nuget.org; this VM's NuGet
+         client cannot reach it (packages come from ../local-feed), so the
+         audit would only emit a NU1900 warning on every build. -->
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+</Project>

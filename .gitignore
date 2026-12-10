@@ -1,0 +1,14 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+.vs/
+
+# Python test-data generators
+__pycache__/
+*.pyc
+
+# Local recordings — hums stay on your machine unless you choose to share one
+my-hum.wav
+*.local.wav
